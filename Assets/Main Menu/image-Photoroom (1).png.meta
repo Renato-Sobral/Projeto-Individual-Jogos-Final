@@ -1,0 +1,2106 @@
+fileFormatVersion: 2
+guid: 1c8b20a2f788a40f1bef6b78838204e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6331403572281768256
+    second: image-Photoroom (1)_0
+  - first:
+      213: -4650008610265012788
+    second: image-Photoroom (1)_1
+  - first:
+      213: -1288857376517395046
+    second: image-Photoroom (1)_2
+  - first:
+      213: 7385364056638560691
+    second: image-Photoroom (1)_3
+  - first:
+      213: -8614685964643255451
+    second: image-Photoroom (1)_4
+  - first:
+      213: -5378983029937282192
+    second: image-Photoroom (1)_5
+  - first:
+      213: -3699879298786910984
+    second: image-Photoroom (1)_6
+  - first:
+      213: -7656028530684569046
+    second: image-Photoroom (1)_7
+  - first:
+      213: 114266877225811277
+    second: image-Photoroom (1)_8
+  - first:
+      213: -4953000837862554063
+    second: image-Photoroom (1)_9
+  - first:
+      213: -2171006710879124768
+    second: image-Photoroom (1)_10
+  - first:
+      213: 7572233125856534146
+    second: image-Photoroom (1)_11
+  - first:
+      213: -7579700353931870931
+    second: image-Photoroom (1)_12
+  - first:
+      213: 2405123176489635363
+    second: image-Photoroom (1)_13
+  - first:
+      213: -3766366481335034684
+    second: image-Photoroom (1)_14
+  - first:
+      213: 37674464243249481
+    second: image-Photoroom (1)_15
+  - first:
+      213: 4071923165295751254
+    second: image-Photoroom (1)_16
+  - first:
+      213: -1872336964591290287
+    second: image-Photoroom (1)_17
+  - first:
+      213: 5612545018092563605
+    second: image-Photoroom (1)_18
+  - first:
+      213: 8337678816911966554
+    second: image-Photoroom (1)_19
+  - first:
+      213: -757714935919116729
+    second: image-Photoroom (1)_20
+  - first:
+      213: -1230883053134366683
+    second: image-Photoroom (1)_21
+  - first:
+      213: -2897649400703095415
+    second: image-Photoroom (1)_22
+  - first:
+      213: -5983663197723407113
+    second: image-Photoroom (1)_23
+  - first:
+      213: -2890538702550931201
+    second: image-Photoroom (1)_24
+  - first:
+      213: 7512158412318241992
+    second: image-Photoroom (1)_25
+  - first:
+      213: -2329925572052330735
+    second: image-Photoroom (1)_26
+  - first:
+      213: -455877794155954639
+    second: image-Photoroom (1)_27
+  - first:
+      213: 1195412922412690835
+    second: image-Photoroom (1)_28
+  - first:
+      213: 8734666544601393716
+    second: image-Photoroom (1)_29
+  - first:
+      213: -3431465766274883815
+    second: image-Photoroom (1)_30
+  - first:
+      213: -2667234928847763362
+    second: image-Photoroom (1)_31
+  - first:
+      213: -2356773738308687264
+    second: image-Photoroom (1)_32
+  - first:
+      213: -2154357906975223581
+    second: image-Photoroom (1)_33
+  - first:
+      213: -7726714176197541535
+    second: image-Photoroom (1)_34
+  - first:
+      213: 6889680197095695460
+    second: image-Photoroom (1)_35
+  - first:
+      213: 5534409209941784440
+    second: image-Photoroom (1)_36
+  - first:
+      213: 7463984568075694885
+    second: image-Photoroom (1)_37
+  - first:
+      213: 9153614786371643040
+    second: image-Photoroom (1)_38
+  - first:
+      213: -4887156533363546910
+    second: image-Photoroom (1)_39
+  - first:
+      213: 7883545749956138411
+    second: image-Photoroom (1)_40
+  - first:
+      213: 1642644170198336202
+    second: image-Photoroom (1)_41
+  - first:
+      213: 7560894545471150042
+    second: image-Photoroom (1)_42
+  - first:
+      213: 567689731642730303
+    second: image-Photoroom (1)_43
+  - first:
+      213: -3477807111546477768
+    second: image-Photoroom (1)_44
+  - first:
+      213: 7696322640687413756
+    second: image-Photoroom (1)_45
+  - first:
+      213: 4949959734436486979
+    second: image-Photoroom (1)_46
+  - first:
+      213: -8173932559218047608
+    second: image-Photoroom (1)_47
+  - first:
+      213: 7085752472483438792
+    second: image-Photoroom (1)_48
+  - first:
+      213: 8766879504293447052
+    second: image-Photoroom (1)_49
+  - first:
+      213: 2300974079639963700
+    second: image-Photoroom (1)_50
+  - first:
+      213: 4612711387158234782
+    second: image-Photoroom (1)_51
+  - first:
+      213: 5859769427683442585
+    second: image-Photoroom (1)_52
+  - first:
+      213: 3953706230287846519
+    second: image-Photoroom (1)_53
+  - first:
+      213: -2284572479015561901
+    second: image-Photoroom (1)_54
+  - first:
+      213: 2045497877735069853
+    second: image-Photoroom (1)_55
+  - first:
+      213: 3086184308924545343
+    second: image-Photoroom (1)_56
+  - first:
+      213: 7313377975576908399
+    second: image-Photoroom (1)_57
+  - first:
+      213: 820452959976862002
+    second: image-Photoroom (1)_58
+  - first:
+      213: -5211024939384499671
+    second: image-Photoroom (1)_59
+  - first:
+      213: 4358265100918624691
+    second: image-Photoroom (1)_60
+  - first:
+      213: -635882983128851266
+    second: image-Photoroom (1)_61
+  - first:
+      213: -5123238795110600801
+    second: image-Photoroom (1)_62
+  - first:
+      213: 8049876354861941655
+    second: image-Photoroom (1)_63
+  - first:
+      213: -5678686145222360188
+    second: image-Photoroom (1)_64
+  - first:
+      213: 7828032610041527345
+    second: image-Photoroom (1)_65
+  - first:
+      213: 8006427173391318622
+    second: image-Photoroom (1)_66
+  - first:
+      213: -8789997459034483253
+    second: image-Photoroom (1)_67
+  - first:
+      213: -367004173939443116
+    second: image-Photoroom (1)_68
+  - first:
+      213: 1693729808143404774
+    second: image-Photoroom (1)_69
+  - first:
+      213: -6256953060969113964
+    second: image-Photoroom (1)_70
+  - first:
+      213: 6083023025492300887
+    second: image-Photoroom (1)_71
+  - first:
+      213: 901991131843480898
+    second: image-Photoroom (1)_72
+  - first:
+      213: -7523809996460507641
+    second: image-Photoroom (1)_73
+  - first:
+      213: -2897875961944456461
+    second: image-Photoroom (1)_74
+  - first:
+      213: -6033204706063529806
+    second: image-Photoroom (1)_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: image-Photoroom (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 354
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0497e77f00aadd750800000000000000
+      internalID: 6331403572281768256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 845
+        width: 98
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc565a64ec9d77fb0800000000000000
+      internalID: -4650008610265012788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_2
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 850
+        width: 81
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9de9827b0f0d1ee0800000000000000
+      internalID: -1288857376517395046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_3
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 858
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b911ecea751e7660800000000000000
+      internalID: 7385364056638560691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_4
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 866
+        width: 48
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b35e9f1cc727880800000000000000
+      internalID: -8614685964643255451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_5
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 830
+        width: 126
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073ebbfee630a55b0800000000000000
+      internalID: -5378983029937282192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_6
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 928
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc1cfb616367acc0800000000000000
+      internalID: -3699879298786910984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_7
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 837
+        width: 101
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a5a4e5d9250c590800000000000000
+      internalID: -7656028530684569046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_8
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 929
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d33a29e15f59100800000000000000
+      internalID: 114266877225811277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_9
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 918
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1368df6eaf7634bb0800000000000000
+      internalID: -4953000837862554063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_10
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 918
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e28f0126e80fd1e0800000000000000
+      internalID: -2171006710879124768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_11
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 910
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28edf1798e9f51960800000000000000
+      internalID: 7572233125856534146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_12
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 860
+        width: 118
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dfcf3efae7fc690800000000000000
+      internalID: -7579700353931870931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_13
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 860
+        width: 170
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e49bf39c6b06120800000000000000
+      internalID: 2405123176489635363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_14
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 913
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc561ae3ad2bbbc0800000000000000
+      internalID: -3766366481335034684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_15
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 907
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9417252c9b8d58000800000000000000
+      internalID: 37674464243249481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_16
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 886
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650332c7b80628830800000000000000
+      internalID: 4071923165295751254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_17
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 892
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158f3b5637f1406e0800000000000000
+      internalID: -1872336964591290287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_18
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 896
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cab4915f3c3ed40800000000000000
+      internalID: 5612545018092563605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_19
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 905
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51465585b265b370800000000000000
+      internalID: 8337678816911966554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_20
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 884
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e7883c74e0c75f0800000000000000
+      internalID: -757714935919116729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_21
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 876
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528b0e972660beee0800000000000000
+      internalID: -1230883053134366683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_22
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 868
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98de773f83b79c7d0800000000000000
+      internalID: -2897649400703095415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_23
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 890
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc4e144602c5fca0800000000000000
+      internalID: -5983663197723407113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_24
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 883
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8eee06d5eb2e7d0800000000000000
+      internalID: -2890538702550931201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_25
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 890
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4f0be564c804860800000000000000
+      internalID: 7512158412318241992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_26
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 874
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117d8b469017aafd0800000000000000
+      internalID: -2329925572052330735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_27
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 871
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e7852cf856ca9f0800000000000000
+      internalID: -455877794155954639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_28
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 857
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39de15828b5f69010800000000000000
+      internalID: 1195412922412690835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_29
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 878
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a647ea1f4c73970800000000000000
+      internalID: 8734666544601393716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_30
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 867
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f9546f01cf060d0800000000000000
+      internalID: -3431465766274883815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_31
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 856
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58c38db6f31cfad0800000000000000
+      internalID: -2667234928847763362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_32
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 844
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a242095ce0b4fd0800000000000000
+      internalID: -2356773738308687264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_33
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 340
+        width: 440
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e010bbd5ee2a12e0800000000000000
+      internalID: -2154357906975223581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_34
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 627
+        width: 288
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16145c6056235c490800000000000000
+      internalID: -7726714176197541535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_35
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 779
+        width: 72
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464aeebd2af0d9f50800000000000000
+      internalID: 6889680197095695460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_36
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 779
+        width: 61
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877fa389adb2ecc40800000000000000
+      internalID: 5534409209941784440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_37
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 778
+        width: 81
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52336253b66659760800000000000000
+      internalID: 7463984568075694885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_38
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 779
+        width: 90
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6e178762c280f70800000000000000
+      internalID: 9153614786371643040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_39
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 687
+        width: 165
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4e223b6055d2cb0800000000000000
+      internalID: -4887156533363546910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_40
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 686
+        width: 164
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba51dac371bf76d60800000000000000
+      internalID: 7883545749956138411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_41
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 686
+        width: 162
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2c9017b28dbc610800000000000000
+      internalID: 1642644170198336202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_42
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 686
+        width: 158
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad71ffe9781bde860800000000000000
+      internalID: 7560894545471150042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_43
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 367
+        width: 317
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37a33d9dc6d0e700800000000000000
+      internalID: 567689731642730303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_44
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 593
+        width: 165
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833e1f6bbd85cbfc0800000000000000
+      internalID: -3477807111546477768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_45
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 592
+        width: 164
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf938f23aa4deca60800000000000000
+      internalID: 7696322640687413756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_46
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 592
+        width: 162
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fd297072ac1b440800000000000000
+      internalID: 4949959734436486979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_47
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 592
+        width: 158
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8850fcd05ab509e80800000000000000
+      internalID: -8173932559218047608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_48
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 499
+        width: 165
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0a8b0f456a55260800000000000000
+      internalID: 7085752472483438792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_49
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 498
+        width: 162
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c854012d5763aa970800000000000000
+      internalID: 8766879504293447052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_50
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 498
+        width: 162
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438425efbb3beef10800000000000000
+      internalID: 2300974079639963700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_51
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 497
+        width: 157
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9647f24194a30040800000000000000
+      internalID: 4612711387158234782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_52
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 446
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ff3c28f35125150800000000000000
+      internalID: 5859769427683442585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_53
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 446
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c4e8a6ed26ed630800000000000000
+      internalID: 3953706230287846519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_54
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 446
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355d4ac3f619b40e0800000000000000
+      internalID: -2284572479015561901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_55
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 446
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98d6377b71136c10800000000000000
+      internalID: 2045497877735069853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_56
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 446
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39f4d4174454da20800000000000000
+      internalID: 3086184308924545343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_57
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 369
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f625d6655865e7560800000000000000
+      internalID: 7313377975576908399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_58
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 368
+        width: 58
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231b652ce95d26b00800000000000000
+      internalID: 820452959976862002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_59
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 371
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92219444d68bea7b0800000000000000
+      internalID: -5211024939384499671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_60
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 371
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b19c39a40bab7c30800000000000000
+      internalID: 4358265100918624691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_61
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 370
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc93efbbc3ec27f0800000000000000
+      internalID: -635882983128851266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_62
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 371
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9faeedb57996e8b0800000000000000
+      internalID: -5123238795110600801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_63
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 240
+        width: 57
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793cc5905e7e6bf60800000000000000
+      internalID: 8049876354861941655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_64
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 240
+        width: 161
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483c613b9014131b0800000000000000
+      internalID: -5678686145222360188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_65
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 239
+        width: 189
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cf2b32f22c2ac60800000000000000
+      internalID: 7828032610041527345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_66
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 245
+        width: 117
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e3606281b8c1f60800000000000000
+      internalID: 8006427173391318622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_67
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 237
+        width: 64
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5d9a5e1e7a30680800000000000000
+      internalID: -8789997459034483253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_68
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 244
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45af045f5a328eaf0800000000000000
+      internalID: -367004173939443116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_69
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 244
+        width: 129
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eec0e76946518710800000000000000
+      internalID: 1693729808143404774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_70
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 243
+        width: 136
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49694a08756da29a0800000000000000
+      internalID: -6256953060969113964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_71
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 241
+        width: 141
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7549df2663d3b6450800000000000000
+      internalID: 6083023025492300887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 411
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d451cc724848c00800000000000000
+      internalID: 901991131843480898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_73
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 48
+        width: 331
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e307bcbae069790800000000000000
+      internalID: -7523809996460507641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_74
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 43
+        width: 396
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2482d8a2da8c7d0800000000000000
+      internalID: -2897875961944456461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: image-Photoroom (1)_75
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 40
+        width: 312
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b84eddf840c54ca0800000000000000
+      internalID: -6033204706063529806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      image-Photoroom (1)_0: 6331403572281768256
+      image-Photoroom (1)_1: -4650008610265012788
+      image-Photoroom (1)_10: -2171006710879124768
+      image-Photoroom (1)_11: 7572233125856534146
+      image-Photoroom (1)_12: -7579700353931870931
+      image-Photoroom (1)_13: 2405123176489635363
+      image-Photoroom (1)_14: -3766366481335034684
+      image-Photoroom (1)_15: 37674464243249481
+      image-Photoroom (1)_16: 4071923165295751254
+      image-Photoroom (1)_17: -1872336964591290287
+      image-Photoroom (1)_18: 5612545018092563605
+      image-Photoroom (1)_19: 8337678816911966554
+      image-Photoroom (1)_2: -1288857376517395046
+      image-Photoroom (1)_20: -757714935919116729
+      image-Photoroom (1)_21: -1230883053134366683
+      image-Photoroom (1)_22: -2897649400703095415
+      image-Photoroom (1)_23: -5983663197723407113
+      image-Photoroom (1)_24: -2890538702550931201
+      image-Photoroom (1)_25: 7512158412318241992
+      image-Photoroom (1)_26: -2329925572052330735
+      image-Photoroom (1)_27: -455877794155954639
+      image-Photoroom (1)_28: 1195412922412690835
+      image-Photoroom (1)_29: 8734666544601393716
+      image-Photoroom (1)_3: 7385364056638560691
+      image-Photoroom (1)_30: -3431465766274883815
+      image-Photoroom (1)_31: -2667234928847763362
+      image-Photoroom (1)_32: -2356773738308687264
+      image-Photoroom (1)_33: -2154357906975223581
+      image-Photoroom (1)_34: -7726714176197541535
+      image-Photoroom (1)_35: 6889680197095695460
+      image-Photoroom (1)_36: 5534409209941784440
+      image-Photoroom (1)_37: 7463984568075694885
+      image-Photoroom (1)_38: 9153614786371643040
+      image-Photoroom (1)_39: -4887156533363546910
+      image-Photoroom (1)_4: -8614685964643255451
+      image-Photoroom (1)_40: 7883545749956138411
+      image-Photoroom (1)_41: 1642644170198336202
+      image-Photoroom (1)_42: 7560894545471150042
+      image-Photoroom (1)_43: 567689731642730303
+      image-Photoroom (1)_44: -3477807111546477768
+      image-Photoroom (1)_45: 7696322640687413756
+      image-Photoroom (1)_46: 4949959734436486979
+      image-Photoroom (1)_47: -8173932559218047608
+      image-Photoroom (1)_48: 7085752472483438792
+      image-Photoroom (1)_49: 8766879504293447052
+      image-Photoroom (1)_5: -5378983029937282192
+      image-Photoroom (1)_50: 2300974079639963700
+      image-Photoroom (1)_51: 4612711387158234782
+      image-Photoroom (1)_52: 5859769427683442585
+      image-Photoroom (1)_53: 3953706230287846519
+      image-Photoroom (1)_54: -2284572479015561901
+      image-Photoroom (1)_55: 2045497877735069853
+      image-Photoroom (1)_56: 3086184308924545343
+      image-Photoroom (1)_57: 7313377975576908399
+      image-Photoroom (1)_58: 820452959976862002
+      image-Photoroom (1)_59: -5211024939384499671
+      image-Photoroom (1)_6: -3699879298786910984
+      image-Photoroom (1)_60: 4358265100918624691
+      image-Photoroom (1)_61: -635882983128851266
+      image-Photoroom (1)_62: -5123238795110600801
+      image-Photoroom (1)_63: 8049876354861941655
+      image-Photoroom (1)_64: -5678686145222360188
+      image-Photoroom (1)_65: 7828032610041527345
+      image-Photoroom (1)_66: 8006427173391318622
+      image-Photoroom (1)_67: -8789997459034483253
+      image-Photoroom (1)_68: -367004173939443116
+      image-Photoroom (1)_69: 1693729808143404774
+      image-Photoroom (1)_7: -7656028530684569046
+      image-Photoroom (1)_70: -6256953060969113964
+      image-Photoroom (1)_71: 6083023025492300887
+      image-Photoroom (1)_72: 901991131843480898
+      image-Photoroom (1)_73: -7523809996460507641
+      image-Photoroom (1)_74: -2897875961944456461
+      image-Photoroom (1)_75: -6033204706063529806
+      image-Photoroom (1)_8: 114266877225811277
+      image-Photoroom (1)_9: -4953000837862554063
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

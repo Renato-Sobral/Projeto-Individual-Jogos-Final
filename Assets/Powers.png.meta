@@ -1,0 +1,266 @@
+fileFormatVersion: 2
+guid: 4fd87fd9fd61c4bd8adfe1b8a09af1f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6118724581778031455
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_0
+  - first:
+      213: -3528757677944000064
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_1
+  - first:
+      213: -1656436983074992984
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_2
+  - first:
+      213: 3709938670734160305
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_3
+  - first:
+      213: -6633453421958300203
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_4
+  - first:
+      213: 4278486645969637737
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_5
+  - first:
+      213: -5504720840181328539
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_6
+  - first:
+      213: 1979299110527881154
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_7
+  - first:
+      213: -570431808202590811
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_8
+  - first:
+      213: -410032017794030955
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_9
+  - first:
+      213: -280046122187640943
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_10
+  - first:
+      213: -3652126002292480022
+    second: ChatGPT Image May 10, 2026, 11_26_01 PM_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shield
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 370
+        width: 288
+        height: 351
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c137bb8695570fc0800000000000000
+      internalID: -3528757677944000064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlowMo
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 361
+        width: 368
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1389f90995c7330800000000000000
+      internalID: 3709938670734160305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Repelent
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 337
+        width: 387
+        height: 396
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5655d45af8d4b93b0800000000000000
+      internalID: -5504720840181328539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Invisible
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 361
+        width: 318
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7a36e20ca015dc0800000000000000
+      internalID: -3652126002292480022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e0333938bd24b49d881093e39519ec97
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChatGPT Image May 10, 2026, 11_26_01 PM_0: 6118724581778031455
+      ChatGPT Image May 10, 2026, 11_26_01 PM_10: -280046122187640943
+      ChatGPT Image May 10, 2026, 11_26_01 PM_2: -1656436983074992984
+      ChatGPT Image May 10, 2026, 11_26_01 PM_4: -6633453421958300203
+      ChatGPT Image May 10, 2026, 11_26_01 PM_5: 4278486645969637737
+      ChatGPT Image May 10, 2026, 11_26_01 PM_7: 1979299110527881154
+      ChatGPT Image May 10, 2026, 11_26_01 PM_8: -570431808202590811
+      ChatGPT Image May 10, 2026, 11_26_01 PM_9: -410032017794030955
+      Invisible: -3652126002292480022
+      Repelent: -5504720840181328539
+      Shield: -3528757677944000064
+      SlowMo: 3709938670734160305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
