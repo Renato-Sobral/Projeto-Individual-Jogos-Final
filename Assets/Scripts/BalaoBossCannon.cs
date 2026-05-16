@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 
@@ -45,6 +46,12 @@ public class BalaoBossCannon : MonoBehaviour
 
     [Tooltip("Atraso antes de destruir (para animações).")]
     [SerializeField] private float destroyDelay = 1.5f;
+
+    [Tooltip("Se true, após morrer redireciona para a cena de vitória.")]
+    [SerializeField] private bool loadVictorySceneOnDeath = true;
+
+    [Tooltip("Nome da cena de vitória a carregar quando o boss morrer.")]
+    [SerializeField] private string victorySceneName = "Victory";
 
     [Tooltip("Tempo de imunidade (flash) após levar dano.")]
     [SerializeField] private float damageImmunityTime = 0.1f;
@@ -135,6 +142,10 @@ public class BalaoBossCannon : MonoBehaviour
 
     [Tooltip("Camada do jogador para detectar hit do beam.")]
     [SerializeField] private string playerTag = "Player";
+
+    [Header("Beam — Projetéis")]
+    [Tooltip("Se true, o beam destrói projéteis repelidos pelo jogador. Se false, projéteis não são destruídos pelo beam.")]
+    [SerializeField] private bool beamDestroysProjectiles = false;
     #endregion
 
     // ══════════════════════════════════════════════════════════════════════════
@@ -935,9 +946,9 @@ public class BalaoBossCannon : MonoBehaviour
             var proj = hit.GetComponentInParent<BalaoProjectile>();
             if (proj != null)
             {
-                if (proj.IsRepelled)
+                if (proj.IsRepelled && beamDestroysProjectiles)
                     Destroy(proj.gameObject);
-                // else: bala do boss — ignorar completamente
+                // else: bala do boss — ignorar completamente OR beam não destrói projéteis
             }
         }
     }
@@ -1297,6 +1308,13 @@ public class BalaoBossCannon : MonoBehaviour
         }
 
         yield return new WaitForSeconds(Mathf.Max(0f, destroyDelay - 1.4f));
+
+        if (loadVictorySceneOnDeath && !string.IsNullOrWhiteSpace(victorySceneName))
+        {
+            Time.timeScale = 1f;
+            SceneManager.LoadScene(victorySceneName);
+            yield break;
+        }
 
         if (destroyOnDeath)
             Destroy(gameObject);

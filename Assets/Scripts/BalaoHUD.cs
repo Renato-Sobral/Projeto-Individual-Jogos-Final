@@ -18,6 +18,10 @@ public class BalaoHUD : MonoBehaviour
     [SerializeField] private Slider airSlider;
     [Tooltip("Texto opcional que mostra a percentagem (ex: '82%'). Pode ser deixado vazio.")]
     [SerializeField] private TMP_Text airLabel;
+
+    [Header("Contagem de Mortes")]
+    [Tooltip("Texto opcional para mostrar a contagem de mortes. Pode ser deixado vazio.")]
+    [SerializeField] private TMP_Text deathCountLabel;
     #endregion
 
     // ──────────────────────────────────────────────────────────────────────────
@@ -26,9 +30,9 @@ public class BalaoHUD : MonoBehaviour
     [Tooltip("Imagem de fill do slider (para mudar cor dinamicamente).")]
     [SerializeField] private Image sliderFillImage;
     [Tooltip("Cor quando o ar está cheio (100%).")]
-    [SerializeField] private Color colorFull  = new Color(0.3f, 0.85f, 1f);
+    [SerializeField] private Color colorFull = new Color(0.3f, 0.85f, 1f);
     [Tooltip("Cor quando o ar está a meio (~50%).")]
-    [SerializeField] private Color colorMid   = new Color(1f, 0.85f, 0.2f);
+    [SerializeField] private Color colorMid = new Color(1f, 0.85f, 0.2f);
     [Tooltip("Cor quando o ar está baixo (~0%).")]
     [SerializeField] private Color colorEmpty = new Color(1f, 0.25f, 0.2f);
 
@@ -79,6 +83,7 @@ public class BalaoHUD : MonoBehaviour
         UpdateFillColor(targetAir);
         UpdateLabel(targetAir);
         UpdatePulse(targetAir);
+        UpdateDeathCount();
     }
     #endregion
 
@@ -127,6 +132,13 @@ public class BalaoHUD : MonoBehaviour
             c.a = 1f;
             sliderFillImage.color = c;
         }
+    }
+
+    private void UpdateDeathCount()
+    {
+        if (deathCountLabel == null || player == null) return;
+
+        deathCountLabel.text = "Mortes: " + BalaoGamePlayer.TotalDeathCount;
     }
     #endregion
 }

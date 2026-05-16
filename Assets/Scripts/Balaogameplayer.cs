@@ -184,6 +184,9 @@ public class BalaoGamePlayer : MonoBehaviour
     private bool lowAirSoundPlayed;
     private Coroutine popAnimCoroutine;
     private Coroutine boostAnimCoroutine;
+    private int deathCount;
+
+    private static int totalDeathCount;
 
     private bool isMainMenuLoading;
 
@@ -200,6 +203,10 @@ public class BalaoGamePlayer : MonoBehaviour
     public float PopThresholdPercent => popThreshold;
     /// <summary>True se o balão estourou.</summary>
     public bool IsDead => isDead;
+    /// <summary>Número de vezes que este jogador morreu nesta instância.</summary>
+    public int DeathCount => deathCount;
+    /// <summary>Número total de mortes desta sessão, preservado entre recarregamentos de cena.</summary>
+    public static int TotalDeathCount => totalDeathCount;
     /// <summary>True se o boost está ativo este frame.</summary>
     public bool IsBoostActive => boostHeld && !isDead;
     /// <summary>True se o God Mode está ativo.</summary>
@@ -744,6 +751,8 @@ public class BalaoGamePlayer : MonoBehaviour
         if (godMode) return;
 
         isDead = true;
+        deathCount++;
+        totalDeathCount++;
         boostHeld = false;
 
         StopBoostAudio();
